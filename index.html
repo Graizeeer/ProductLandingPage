@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GRAIZÈR — Future Living Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">GRAIZ<span class="accent">ÈR</span></a>
+
+  <nav id="nav">
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#products" class="nav-cta">Shop Now</a>
+  </nav>
+
+  <div class="hamburger" id="hamburger" onclick="document.getElementById('nav').classList.toggle('open')">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+<section class="hero" id="home">
+
+  <div class="hero-text">
+    <p class="hero-eyebrow">New Collection 2026</p>
+    <h1 class="hero-title">
+      THE FUTURE OF
+      <span class="line-cyan">HOME LIVING</span>
+      <span class="line-pink">IS NOW</span>
+    </h1>
+    <p class="hero-sub">
+      Step into tomorrow's aesthetic today. GRAIZÈR curates
+      hypermodern furniture, retro-inspired décor, and
+      next-generation lifestyle pieces for the bold visionary.
+    </p>
+    <div class="btn-group">
+      <a href="#products" class="btn-primary">▶ Shop Now</a>
+      <a href="#about" class="btn-outline">◈ Explore More</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-frame">
+      <div class="hero-img-inner">
+        <img
+          src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80"
+          alt="Featured GRAIZÈR sofa — The Odyssey Series"
+          loading="lazy"
+        />
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <strong>2.4K+</strong>
+        <span>Products</span>
+      </div>
+      <div class="stat">
+        <strong>98%</strong>
+        <span>Satisfied</span>
+      </div>
+      <div class="stat">
+        <strong>50+</strong>
+        <span>Brands</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="products" id="products">
+
+  <div class="section-head">
+    <p class="section-label">Featured Collection</p>
+    <h2 class="section-title">HANDPICKED FOR <span class="cyan">YOU</span></h2>
+    <p class="section-sub">
+      Each piece is selected for its craftsmanship, futuristic edge,
+      and timeless design language.
+    </p>
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product-card">
+      <span class="product-badge">NEW</span>
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80" alt="Odyssey Armchair" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Seating</p>
+        <h3 class="product-name">Odyssey Armchair</h3>
+        <div class="product-footer">
+          <div class="product-price">₱12,500</div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge sale">SALE</span>
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1549497538-303791108f95?w=600&q=80" alt="Nebula Rattan Lamp" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Lighting</p>
+        <h3 class="product-name">Nebula Rattan Lamp</h3>
+        <div class="product-footer">
+          <div class="product-price">₱4,200 <span class="old-price">₱5,500</span></div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=600&q=80" alt="Linen Throw Pillow Set" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Textiles</p>
+        <h3 class="product-name">Flux Pillow Set</h3>
+        <div class="product-footer">
+          <div class="product-price">₱2,800</div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge hot">HOT</span>
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?w=600&q=80" alt="Cosmos Coffee Table" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Tables</p>
+        <h3 class="product-name">Cosmos Coffee Table</h3>
+        <div class="product-footer">
+          <div class="product-price">₱28,000</div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1592229505726-ca121723b8ef?w=600&q=80" alt="Vortex Ceramic Trio" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Décor</p>
+        <h3 class="product-name">Vortex Ceramic Trio</h3>
+        <div class="product-footer">
+          <div class="product-price">₱3,600</div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge sale">SALE</span>
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Prism Floating Shelf" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Storage</p>
+        <h3 class="product-name">Prism Floating Shelf</h3>
+        <div class="product-footer">
+          <div class="product-price">₱6,900 <span class="old-price">₱8,500</span></div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=600&q=80" alt="Halo Wall Hanging" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Wall Art</p>
+        <h3 class="product-name">Halo Wall Hanging</h3>
+        <div class="product-footer">
+          <div class="product-price">₱1,950</div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <span class="product-badge">NEW</span>
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80" alt="Aurora Wool Rug" loading="lazy"/>
+      </div>
+      <div class="product-info">
+        <p class="product-cat">Rugs</p>
+        <h3 class="product-name">Aurora Wool Rug</h3>
+        <div class="product-footer">
+          <div class="product-price">₱18,500</div>
+          <button class="btn-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="promo">
+  <div class="promo-grid-overlay"></div>
+  <p class="promo-eyebrow">// Limited Time Offer //</p>
+  <h2 class="promo-title">
+    SUMMER SALE — UP TO
+    <span class="neon-pink">40% OFF</span>
+  </h2>
+  <p>Refresh your space for the season. Deals self-destruct at midnight.</p>
+  <a href="#products" class="btn-primary">▶ Explore Products</a>
+</div>
+
+<section class="testimonials" id="about">
+
+  <div class="section-head">
+    <p class="section-label">Customer Reviews</p>
+    <h2 class="section-title">WHAT OUR <span class="cyan">CLIENTS</span> SAY</h2>
+    <p class="section-sub">
+      Real transmissions from people who've upgraded their reality with GRAIZÈR.
+    </p>
+  </div>
+
+  <div class="testimonials-grid">
+
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">
+        "The Odyssey Armchair is absolutely stunning. The quality exceeded
+        my expectations — my living room feels completely transformed into
+        something out of a sci-fi film."
+      </p>
+      <div class="testi-author">
+        <div class="testi-avatar">
+          <img src="https://i.pravatar.cc/100?img=47" alt="Lebron Agustin"/>
+        </div>
+        <div>
+          <p class="testi-name">Lebron Agustin</p>
+          <p class="testi-role">Interior Designer, Manila</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">
+        "Fast shipping and stunning packaging. I ordered the Vortex Ceramic
+        Trio and the Halo Wall Hanging together — the combo is fire.
+        Will definitely order again from GRAIZÈR."
+      </p>
+      <div class="testi-author">
+        <div class="testi-avatar">
+          <img src="https://i.pravatar.cc/100?img=32" alt="Asley Dela Cruz"/>
+        </div>
+        <div>
+          <p class="testi-name">Asley Dela Cruz</p>
+          <p class="testi-role">Homeowner, Cebu</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="stars">★★★★☆</div>
+      <p class="testi-text">
+        "I was skeptical ordering furniture online but GRAIZÈR made the
+        process seamless. The Cosmos Coffee Table is even more striking
+        in person. Highly recommended to every design lover."
+      </p>
+      <div class="testi-author">
+        <div class="testi-avatar">
+          <img src="https://i.pravatar.cc/100?img=23" alt="Kurt Rian Diola"/>
+        </div>
+        <div>
+          <p class="testi-name">Kurt Rian Diola</p>
+          <p class="testi-role">Architect, Davao</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer id="contact">
+
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">GRAIZ<span class="accent">ÈR</span></a>
+      <p>
+        Curated retro-futuristic home décor and lifestyle pieces for
+        the modern Filipino visionary.
+      </p>
+      <div class="social-links">
+        <a href="#" class="social-icon" title="Facebook">FB</a>
+        <a href="#" class="social-icon" title="Instagram">IG</a>
+        <a href="#" class="social-icon" title="Twitter / X">X</a>
+        <a href="#" class="social-icon" title="Pinterest">PT</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Sale Items</a></li>
+        <li><a href="#">Gift Cards</a></li>
+        <li><a href="#">Collections</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <h4>Contact</h4>
+
+      <div class="contact-item">
+        <span class="contact-icon">USR</span>
+        Dench Graizer Agduyeng
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">✉</span>
+        denchagduyeng03@gmail.com
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">☎</span>
+        +63 917 188 4230
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">◈</span>
+        12F BGC Corporate Tower,<br/>
+        Taguig City, Metro Manila
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 GRAIZÈR LIVING CO. ALL RIGHTS RESERVED.</p>
+    <p>
+      <a href="#">Privacy Policy</a>
+      <span class="sep">|</span>
+      <a href="#">Terms &amp; Conditions</a>
+      <span class="sep">|</span>
+      <a href="#">Cookie Policy</a>
+    </p>
+  </div>
+
+</footer>
+
+</body>
+</html>
